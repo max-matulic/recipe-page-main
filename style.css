@@ -1,0 +1,153 @@
+:root {
+  --white: #fff;
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  font-family: "Outfit", sans-serif;
+  background-color: var(--stone-100);
+  color: var(--stone-600);
+}
+
+ul,
+ol {
+  list-style-position: outside;
+}
+
+li {
+  padding-block: 6px;
+  padding-inline-start: 8px;
+  margin-left: 25px;
+  padding-left: 20px;
+}
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid var(--stone-100);
+  padding: 0;
+  margin-block: 24px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+tr {
+  border-bottom: 1px solid var(--stone-100);
+}
+
+tr:last-child {
+  border-bottom: none;
+}
+
+td {
+  padding: 16px;
+}
+
+tr td:nth-child(2) {
+  color: var(--brown-800);
+  font-weight: 600;
+}
+
+.subtitle {
+  font-family: "Young serif", serif;
+  color: var(--brown-800);
+  margin-bottom: 12px;
+}
+
+.container {
+  display: grid;
+  place-content: center;
+  margin-block: 48px;
+
+  @media screen and (max-width: 375px) {
+    margin-block: 0;
+  }
+}
+
+.recipe-card {
+  max-width: 690px;
+  background-color: var(--white);
+  padding: 32px;
+  border-radius: 20px;
+
+  @media screen and (max-width: 375px) {
+    border-radius: 0;
+    padding-top: 0;
+  }
+}
+
+.recipe-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.recipe-image {
+  width: 100%;
+  border-radius: 10px;
+
+  @media screen and (max-width: 375px) {
+    border-radius: 0;
+    width: calc(100% + 64px);
+    margin-left: -32px;
+    margin-right: -32px;
+  }
+}
+
+.recipe-title {
+  font-family: "Young serif", serif;
+  color: var(--stone-900);
+}
+
+.preparation-time {
+  background-color: var(--rose-50);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.preparation-title {
+  color: var(--rose-800);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.preparation-list {
+  ::marker {
+    color: var(--rose-800);
+  }
+}
+
+.ingredients-list {
+  ::marker {
+    color: var(--brown-800);
+  }
+}
+
+.instuctions-list {
+  ::marker {
+    color: var(--brown-800);
+    font-weight: 600;
+  }
+}
+
+.nutrition-info {
+  margin-bottom: 16px;
+}
